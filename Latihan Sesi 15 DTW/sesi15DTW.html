@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 px-4 fixed-top shadow">
+        <a class="navbar-brand fw-bold" href="#">My Portfolio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+            <ul class="navbar-nav">
+                <li class="nav-item mx-2"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item mx-2"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item mx-2"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item mx-2"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero d-flex align-items-center text-center">
+    <div class="container">
+
+        <!-- FOTO PROFIL -->
+        <div class="profile-frame mb-4 mx-auto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCAtvuSDLToHW7aok0Fse5W6b2Mv96pFk9aw&shttps://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCAtvuSDLToHW7aok0Fse5W6b2Mv96pFk9aw&s" alt="Profile Picture">
+        </div>
+
+        <h1 class="fw-bold mb-3">Hi, I'm Jacques Alessandro 👋</h1>
+        <p class="lead mb-4">A Passionate Undergraduate Student & Future Tech Innovator</p>
+
+        <a href="#projects" class="btn btn-primary btn-lg px-4">View My Work</a>
+    </div>
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5 bg-light text-center">
+        <div class="container">
+            <h2 class="fw-bold mb-3">About Me</h2>
+            <p class="text-muted mb-1">Sugma Cum Laude Fighter.</p>
+            <p class="text-muted">Must Graduate 3.5 Years.</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-5">
+    <div class="container text-center">
+        <h2 class="fw-bold mb-4">My Projects</h2>
+
+        <div class="row g-4">
+
+            <!-- PROJECT 1 -->
+            <div class="col-md-4">
+                <div class="project-card shadow-sm rounded p-3">
+                    
+                    <img src="https://img.freepik.com/free-vector/modern-minimalist-mobile-financing-template_141793-1.jpg?semt=ais_hybrid&w=740&q=80" class="project-img mb-3" alt="FinTech Mockup">
+
+                    <h5 class="fw-bold">FinTech System Mockup</h5>
+                    <p class="text-muted">Simulation-based decision project.</p>
+
+                    <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#fintechModal">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODAL -->
+            <div class="modal fade" id="fintechModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">FinTech System Mockup</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="https://img.freepik.com/free-vector/modern-minimalist-mobile-financing-template_141793-1.jpg?semt=ais_hybrid&w=740&q=80
+                            " class="modal-img mb-3">
+
+                            <p class="mt-2 text-center">
+                                <b>This project has not been uploaded yet.</b>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PROJECT 2 -->
+            <div class="col-md-4">
+                <div class="project-card shadow-sm rounded p-3">
+                    
+                    <img src="https://img.freepik.com/free-vector/data-center-isometric-flowchart_1284-17130.jpg?semt=ais_hybrid&w=740&q=80" class="project-img mb-3" alt="Network Project">
+
+                    <h5 class="fw-bold">Network Configuration Project</h5>
+                    <p class="text-muted">LAN & WAN network implementation.</p>
+
+                    <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#networkModal">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODAL -->
+            <div class="modal fade" id="networkModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">Network Configuration Project</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="https://img.freepik.com/free-vector/data-center-isometric-flowchart_1284-17130.jpg?semt=ais_hybrid&w=740&q=80" class="modal-img mb-3">
+
+                            <p class="mt-2 text-center">
+                                <b>This project has not been uploaded yet.</b>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- PROJECT 3 -->
+            <div class="col-md-4">
+                <div class="project-card shadow-sm rounded p-3">
+                    
+                    <img src="https://img.freepik.com/premium-vector/badge-with-qr-code-icon-outline-badge-with-qr-code-vector-icon-color-flat-isolated_96318-76693.jpg?semt=ais_hybrid&w=740&q=80" class="project-img mb-3" alt="QR System">
+
+                    <h5 class="fw-bold">QR Attendance System</h5>
+                    <p class="text-muted">Digital attendance system concept.</p>
+
+                    <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#qrModal">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <!-- MODAL -->
+            <div class="modal fade" id="qrModal" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title">QR Attendance System</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                        </div>
+                        <div class="modal-body">
+                            <img src="https://img.freepik.com/premium-vector/badge-with-qr-code-icon-outline-badge-with-qr-code-vector-icon-color-flat-isolated_96318-76693.jpg?semt=ais_hybrid&w=740&q=80" class="modal-img mb-3">
+
+                            <p class="mt-2 text-center">
+                                <b>This project has not been uploaded yet.</b>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+    </section>
+
+        <!-- CONTACT SECTION -->
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Contact Me</h2>
+
+            <form id="contactForm" class="mx-auto" style="max-width: 700px;">
+                <div class="mb-3">
+                    <label>Name</label>
+                    <input type="text" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Email</label>
+                    <input type="email" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Subject</label>
+                    <input type="text" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label>Message</label>
+                    <textarea class="form-control" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-2">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- THANK YOU POPUP -->
+    <div id="thankYouPopup" class="popup-container">
+        <div class="popup-box">
+            <h3 class="fw-bold">Thank You! 🎉</h3>
+            <p>Your message has been sent successfully.</p>
+            <button id="closePopup" class="btn btn-dark mt-3">Close</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

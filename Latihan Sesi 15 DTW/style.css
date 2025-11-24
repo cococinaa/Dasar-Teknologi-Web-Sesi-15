@@ -1,0 +1,91 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to bottom right, #0d6efd, #002b59);
+    color: white;
+}
+
+/* PROJECT CARDS */
+.project-card {
+    background: white;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* POPUP */
+.popup-container {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,0,0,0.6);
+    z-index: 9999;
+}
+
+.popup-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+}
+
+/* HERO ESTETIK */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, #0a58ca, #001f3f);
+    color: white;
+    padding-top: 120px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* PROFILE FRAME */
+.profile-frame {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid rgba(255,255,255,0.8);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.profile-frame:hover {
+    transform: scale(1.05);
+}
+
+.profile-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.modal-img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.project-card {
+    transition: 0.25s;
+    background: white;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
